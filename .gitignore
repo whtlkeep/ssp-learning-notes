@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+*.pyc
+.venv/
+.env
+*.log
+build/
+dist/
