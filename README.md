@@ -1,2 +1,1 @@
 # ssp-learning-notes
-*.pdf
